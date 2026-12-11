@@ -79,7 +79,7 @@ export function DownloadSection() {
             className="flex flex-col sm:flex-row gap-4"
           >
             <motion.a
-              href="images/Currículo_Davi_NunesCarvalho.pdf"
+              href="/cv.pdf"
               download
               whileHover={{ scale: 1.02 }}
               whileTap={{ scale: 0.98 }}
