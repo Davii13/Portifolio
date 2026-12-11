@@ -120,7 +120,7 @@ export function AboutSection() {
                     alt="Davi Nunes"
                     width={320}
                     height={400}
-                    className="w-full h-[450px] object-cover"
+                    className="w-full h-[450px] object-cover brightness-75"
                   />
                 </motion.div>
               </div>
