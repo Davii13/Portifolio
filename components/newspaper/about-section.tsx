@@ -116,7 +116,7 @@ export function AboutSection() {
                   transition={{ scale: { duration: 0.5 } }}
                 >
                   <Image
-                    src="/images/atletico.jpg"
+                    src="/images/eu.jpeg"
                     alt="Davi Nunes"
                     width={320}
                     height={400}
